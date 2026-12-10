@@ -82,6 +82,7 @@ through `/etc/fstab`, by volume UUID, hidden from Finder with `nobrowse`:
 | MobileSync | `~/Library/Application Support/MobileSync` (iPhone backups) | 14.5 GiB |
 | Gradle | `~/.gradle` | 7.3 GiB |
 | Downloads | `~/Downloads` | 1.6 GiB |
+| MossEmail | `~/MossEmail` (MOSS Mail's data folder; made new on the SSD, not moved) | (new) |
 
 That is about 255 GiB freed. The Mac's free space went from 5.5 GiB at the low point to **299 GiB**.
 
@@ -143,7 +144,7 @@ manager that links or clones from a shared store (pnpm, for example) needs its s
 projects too. **Copying turns clones into full copies:** the SSD needed about **374 GiB** for what took 255 GiB
 on the Mac. Size the SSD with that in mind.
 
-**Spotlight off on the cache-only volumes** (Developer, Android, AVD, Gradle, MobileSync), with `sudo mdutil -i
+**Spotlight off on the cache-only volumes** (Developer, Android, AVD, Gradle, MobileSync, MossEmail), with `sudo mdutil -i
 off <path>`:
 - they hold nothing worth searching
 - they hold over a million files that builds rewrite constantly

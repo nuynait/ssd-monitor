@@ -11,6 +11,7 @@ SSD_VOLUMES=(
   "AVD|AD8422D5-1189-4D4B-90A8-DEFADEB4D2B2|$HOME/.android/avd"
   "MobileSync|B1ED2927-A59E-4AF9-9436-367DEA8DDDE6|$HOME/Library/Application Support/MobileSync"
   "Gradle|E3C59F39-1840-45F7-ADAA-F248740611E6|$HOME/.gradle"
+  "MossEmail|76EF4808-6E2A-489F-A73A-AEE32825DD0A|$HOME/MossEmail"
 )
 # The enclosure's USB name in the IORegistry (this one has an RTL9220 bridge): the name shown by
 # `ioreg -r -c IOUSBHostDevice -d 1 | grep -i '<your enclosure>'`. Its id changes on every reconnect, which is how
