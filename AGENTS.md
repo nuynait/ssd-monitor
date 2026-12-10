@@ -82,7 +82,7 @@ through `/etc/fstab`, by volume UUID, hidden from Finder with `nobrowse`:
 | MobileSync | `~/Library/Application Support/MobileSync` (iPhone backups) | 14.5 GiB |
 | Gradle | `~/.gradle` | 7.3 GiB |
 | Downloads | `~/Downloads` | 1.6 GiB |
-| MossEmail | `~/MossEmail` (MOSS Mail's data folder; made new on the SSD, not moved) | (new) |
+| MossEmail | `~/MossEmail` (a mail app's data folder; made new on the SSD, not moved) | (new) |
 
 That is about 255 GiB freed. The Mac's free space went from 5.5 GiB at the low point to **299 GiB**.
 
