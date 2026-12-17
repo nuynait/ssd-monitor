@@ -12,6 +12,7 @@ SSD_VOLUMES=(
   "MobileSync|B1ED2927-A59E-4AF9-9436-367DEA8DDDE6|$HOME/Library/Application Support/MobileSync"
   "Gradle|E3C59F39-1840-45F7-ADAA-F248740611E6|$HOME/.gradle"
   "MossEmail|76EF4808-6E2A-489F-A73A-AEE32825DD0A|$HOME/MossEmail"
+  "DeletedSessions|049A8E6D-A923-4401-B59B-0B3BE0B7B561|/Volumes/DeletedSessions"  # no /etc/fstab line: macOS mounts it there
 )
 # The enclosure's USB name in the IORegistry (this one has an RTL9220 bridge): the name shown by
 # `ioreg -r -c IOUSBHostDevice -d 1 | grep -i '<your enclosure>'`. Its id changes on every reconnect, which is how

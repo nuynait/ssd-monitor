@@ -83,6 +83,7 @@ through `/etc/fstab`, by volume UUID, hidden from Finder with `nobrowse`:
 | Gradle | `~/.gradle` | 7.3 GiB |
 | Downloads | `~/Downloads` | 1.6 GiB |
 | MossEmail | `~/MossEmail` (a mail app's data folder; made new on the SSD, not moved) | (new) |
+| DeletedSessions | `/Volumes/DeletedSessions` (an app's trash folder; made new on the SSD. No `/etc/fstab` line and no locked folder: macOS mounts it at this path, and the app reports an error while it is missing) | (new) |
 
 That is about 255 GiB freed. The Mac's free space went from 5.5 GiB at the low point to **299 GiB**.
 
