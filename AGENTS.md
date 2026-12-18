@@ -83,7 +83,7 @@ through `/etc/fstab`, by volume UUID, hidden from Finder with `nobrowse`:
 | Gradle | `~/.gradle` | 7.3 GiB |
 | Downloads | `~/Downloads` | 1.6 GiB |
 | MossEmail | `~/MossEmail` (a mail app's data folder; made new on the SSD, not moved) | (new) |
-| DeletedSessions | `/Volumes/DeletedSessions` (an app's trash folder; made new on the SSD. No `/etc/fstab` line and no locked folder: macOS mounts it at this path, and the app reports an error while it is missing) | (new) |
+| DeletedSessions | `~/DeletedSessions` (an app's trash folder; made new on the SSD, not moved) | (new) |
 
 That is about 255 GiB freed. The Mac's free space went from 5.5 GiB at the low point to **299 GiB**.
 
@@ -970,6 +970,10 @@ rule up when they restart.
 - **The SSD's temperature can't be read on macOS** through a USB bridge like the RTL9220. `smartctl` can't pass
   commands through it without a third-party kernel extension. A failing or overheating SSD shows up as a
   disconnect, which SSD Monitor catches.
+- **Every volume needs its `/etc/fstab` line, new ones too.** A volume made with `diskutil apfs addVolume` and no
+  fstab line is mounted by macOS at `/Volumes/<Name>` like any external disk: it shows in Finder and on the desktop
+  with an eject button, its folder vanishes while unplugged instead of staying locked, and ownership is off. Give
+  it a path, a locked placeholder and a `rw,nobrowse` line like the others, and turn ownership on.
 - **Files that differ only in creation date** (rsync's `.f......n..`) are fixed by `-N` on the next sync. Don't
   count them as real differences.
 
